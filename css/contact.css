@@ -1,0 +1,115 @@
+/* ---------- Contact cards ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5); /* 24 */
+}
+.contact-card {
+  display: grid;
+  justify-items: start; /* items sit at the start of the grid */
+  gap: var(--space-3); /* 12 */
+}
+.contact-icon {
+  display: grid;
+  place-items: center; /* symbol in the middle of the square */
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md); /* 12 */
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  font-size: 24px;
+}
+.contact-card h2 {
+  font-size: 24px;
+}
+.contact-link {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+  overflow-wrap: anywhere; /* long email can wrap */
+}
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- FAQ ---------- */
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5); /* 24 */
+}
+.faq-card h3 {
+  margin-block-end: var(--space-3); /* 12 */
+  font-size: 18px;
+}
+.faq-card p {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Stacked notices ---------- */
+/* parent is relative, the two notices are absolute inside it */
+.notice-area {
+  position: relative;
+  height: 220px;
+  margin-block-end: var(--space-6); /* 32 */
+}
+.notice {
+  position: absolute;
+  width: 440px;
+  max-width: calc(100% - 24px);
+  border-radius: var(--radius-card);
+  padding: var(--space-5); /* 24 */
+}
+/* back notice: green, pushed 24 from the top and from the start */
+.notice-back {
+  inset-block-start: var(--space-5); /* 24 */
+  inset-inline-start: var(--space-5); /* 24 */
+  z-index: 1;
+  height: 190px;
+  padding-block-start: 132px; /* leaves room so its text shows under the front card */
+  background-color: var(--color-primary-light);
+  font-size: 12px;
+}
+/* front notice: white, at top 0 / start 0, drawn above the back one */
+.notice-front {
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  z-index: 2;
+  min-height: 150px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow);
+}
+.notice-front h3 {
+  margin-block: 10px 6px;
+}
+.notice-front p {
+  font-size: 13px;
+}
+
+/* mobile */
+@media (max-width: 639px) {
+  .contact-grid,
+  .faq-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4); /* 16 */
+  }
+  .contact-link {
+    font-size: 16px;
+  }
+  .notice-area {
+    height: 250px;
+  }
+  .notice {
+    padding: 20px;
+  }
+  .notice-back {
+    height: 218px;
+    padding-block-start: 150px;
+  }
+  .notice-front {
+    min-height: 175px;
+  }
+}

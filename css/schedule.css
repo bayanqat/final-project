@@ -1,0 +1,162 @@
+/* ---------- Schedule layout: agenda + reminder ---------- */
+/* RTL: agenda (first) on the right, reminder 320 on the left */
+.schedule-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: var(--space-6); /* 32 */
+  align-items: start;
+}
+
+/* ---------- Agenda box (scrolls on its own) ---------- */
+.agenda-box {
+  height: 440px;
+  overflow: auto; /* the box scrolls, not the page */
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+.agenda-box:focus-visible {
+  outline: 3px solid var(--color-warm);
+  outline-offset: 4px;
+}
+/* dark title stays at the top while the rows scroll under it */
+.agenda-title {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3); /* 12 */
+  padding: 20px var(--space-5); /* 20 x 24 */
+  background-color: var(--color-dark);
+  color: var(--color-surface);
+}
+.agenda-title h2 {
+  font-size: 20px;
+}
+
+/* ---------- Agenda rows ---------- */
+.agenda-item {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr); /* time column + content */
+  gap: 20px;
+  padding: var(--space-5); /* 24 */
+  border-block-end: 1px solid var(--color-border);
+}
+.agenda-when {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1); /* 4 */
+  color: var(--color-primary);
+}
+.agenda-day {
+  font-size: 14px;
+  font-weight: 700;
+}
+.agenda-time {
+  font-size: 20px;
+  font-weight: 700;
+}
+.agenda-item h3 {
+  margin-block: var(--space-2); /* 8 */
+  font-size: 18px;
+}
+.agenda-desc {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+.agenda-link {
+  font-size: 13px;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+.agenda-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Reminder card ---------- */
+.reminder h2 {
+  margin-block: var(--space-3); /* 12 */
+}
+.reminder-text {
+  padding-block-end: 20px;
+  margin-block-end: 20px;
+  border-block-end: 1px solid var(--color-border); /* divider */
+}
+.reminder-link {
+  display: block;
+  margin-block-start: var(--space-4); /* 16 */
+  font-size: 13px;
+  text-align: center;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+.reminder-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Week table (horizontal scroll inside its box) ---------- */
+.table-scroll {
+  overflow-x: auto; /* only the table scrolls, not the page */
+  overflow-y: hidden; /* no extra vertical bar under the horizontal one */
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+.table-scroll:focus-visible {
+  outline: 3px solid var(--color-warm);
+  outline-offset: 4px;
+}
+.week-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.week-table caption {
+  padding: var(--space-4) 20px; /* 16 x 20 */
+  font-size: 13px;
+  text-align: start;
+  color: var(--color-text-muted);
+}
+.week-table th,
+.week-table td {
+  padding: var(--space-4) 20px; /* 16 x 20 */
+  border-block-start: 1px solid var(--color-border);
+  text-align: start;
+}
+.week-table th {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+/* tablet + mobile: below 1024 */
+@media (max-width: 1023px) {
+  /* one column: agenda first, then the reminder */
+  .schedule-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5); /* 24 */
+  }
+}
+
+/* mobile */
+@media (max-width: 639px) {
+  .agenda-box {
+    height: 400px;
+  }
+  .agenda-title {
+    padding: var(--space-4); /* 16 */
+  }
+  .agenda-title h2 {
+    font-size: 18px;
+  }
+  .agenda-item {
+    grid-template-columns: 68px minmax(0, 1fr);
+    gap: var(--space-3); /* 12 */
+    padding: 20px;
+  }
+  .agenda-item h3 {
+    font-size: 16px;
+  }
+}

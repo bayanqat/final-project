@@ -1,0 +1,67 @@
+/* ---------- Session card page (inside the inner iframe) ---------- */
+body {
+  padding: var(--space-4); /* 16 */
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ---------- Lesson card ---------- */
+.lesson-card {
+  padding: var(--space-4); /* 16 */
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md); /* 12 */
+  background-color: var(--color-surface);
+}
+h1 {
+  margin-block: 0 var(--space-2); /* 8 under */
+  font-size: 18px;
+  line-height: 1.3;
+  letter-spacing: -1px;
+}
+.lesson-text {
+  margin-block-end: var(--space-3); /* 12 */
+  color: var(--color-text-muted);
+}
+
+/* ---------- Target links ---------- */
+.lesson-links {
+  display: flex;
+  flex-wrap: wrap; /* links wrap, never leave the frame */
+  gap: var(--space-2); /* 8 */
+}
+.lesson-links a {
+  padding: 7px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm); /* 8 */
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  font-size: 12px;
+  line-height: 1.7;
+  text-decoration: none;
+}
+.lesson-links a:hover {
+  background-color: var(--color-primary-light);
+}
+.lesson-links a:focus-visible {
+  outline-offset: 2px;
+}
+
+/* narrow frame: 400px or less */
+@media (max-width: 400px) {
+  body {
+    padding: var(--space-3); /* 12 */
+  }
+  .lesson-card {
+    padding: var(--space-3); /* 12 */
+  }
+  h1 {
+    font-size: 16px;
+  }
+  .lesson-links {
+    gap: 6px;
+  }
+  .lesson-links a {
+    padding: 6px var(--space-2); /* 6 x 8 */
+    font-size: 11px;
+  }
+}

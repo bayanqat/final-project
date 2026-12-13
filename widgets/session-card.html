@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مدار | بطاقة الجلسة</title>
+    <link rel="stylesheet" href="../css/shared.css" />
+    <link rel="stylesheet" href="../css/session-card.css" />
+  </head>
+
+  <body>
+    <!-- ================= Lesson card (inside the iframe of preview.html) ================= -->
+    <article class="lesson-card">
+      <h1>جرّب وجهة الرابط</h1>
+      <p class="lesson-text">نفس الموقع، ومستويات مختلفة للفتح.</p>
+
+      <!-- ================= Target tests ================= -->
+      <!-- _self: inner frame only / _parent: the preview / _top: the whole page -->
+      <div class="lesson-links">
+        <a href="../courses.html" target="_self">داخل الإطار</a>
+        <a href="../schedule.html" target="_parent">داخل المعاينة</a>
+        <a href="../contact.html" target="_top">في الصفحة كاملة</a>
+      </div>
+    </article>
+  </body>
+</html>

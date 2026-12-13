@@ -1,0 +1,340 @@
+﻿page,device,viewport,element,index,x,y,width,height,font,fontSize,lineHeight,padding,gap,radius,color,background,position
+index.html,desktop,1440,container header-inner,0,160,0,1120,91.5,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,desktop,1440,container section hero,1,160,92.5,1120,528.3,"Tahoma, Arial, sans-serif",16px,27.2px,64px 0px,48px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,desktop,1440,badge,2,1116.5,158.5,163.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,desktop,1440,btn btn-primary,3,1137.5,439.6,142.5,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+index.html,desktop,1440,btn btn-secondary,4,989.7,439.6,135.7,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,desktop,1440,hero-board,5,160,166.5,522.9,380.3,"Tahoma, Arial, sans-serif",16px,27.2px,32px,normal,24px,"rgb(255, 255, 255)","rgb(23, 43, 68)",relative
+index.html,desktop,1440,container section,6,160,620.8,1120,608.6,"Tahoma, Arial, sans-serif",16px,27.2px,48px 0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,desktop,1440,grid-3,7,160,794.4,1120,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,desktop,1440,card course-card,8,922.7,794.4,357.3,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,desktop,1440,course-art,9,947.7,819.4,307.3,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+index.html,desktop,1440,badge,10,967.7,861.8,76,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+index.html,desktop,1440,btn btn-secondary,11,947.7,1112.1,307.3,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,desktop,1440,card course-card,12,541.3,794.4,357.3,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,desktop,1440,course-art,13,566.3,819.4,307.3,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+index.html,desktop,1440,badge,14,586.3,861.8,71.7,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+index.html,desktop,1440,btn btn-secondary,15,566.3,1112.1,307.3,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,desktop,1440,card course-card,16,160,794.4,357.3,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,desktop,1440,course-art,17,185,819.4,307.3,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+index.html,desktop,1440,badge,18,205,861.8,94.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+index.html,desktop,1440,btn btn-secondary,19,185,1112.1,307.3,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,desktop,1440,container section,20,160,1229.5,1120,501.6,"Tahoma, Arial, sans-serif",16px,27.2px,48px 0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,desktop,1440,partners-board,21,160,1403,1120,280,"Tahoma, Arial, sans-serif",16px,27.2px,24px,24px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,desktop,1440,partner ,22,854,1477,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,desktop,1440,partner ,23,650,1477,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,desktop,1440,partner ,24,446,1477,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,desktop,1440,partner ,25,854,1565,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,desktop,1440,partner ,26,650,1565,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,desktop,1440,partner partner-special,27,466,1575,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+index.html,desktop,1440,container,28,160,1731,1120,107.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,desktop,1440,btn btn-primary,29,184,1762.7,132.1,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+index.html,desktop,1440,site-footer,30,0,1886.8,1440,336.8,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+index.html,desktop,1440,container,31,160,1926.8,1120,200.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+index.html,desktop,1440,help-float,32,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+index.html,tablet,834,container header-inner,0,24,0,786,91.5,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,16px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,tablet,834,container section hero,1,24,92.5,786,857.3,"Tahoma, Arial, sans-serif",16px,27.2px,48px 0px,32px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,tablet,834,badge,2,646.5,142.5,163.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,tablet,834,btn btn-primary,3,667.5,372.3,142.5,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+index.html,tablet,834,btn btn-secondary,4,519.7,372.3,135.7,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,tablet,834,hero-board,5,24,521.5,786,380.3,"Tahoma, Arial, sans-serif",16px,27.2px,32px,normal,24px,"rgb(255, 255, 255)","rgb(23, 43, 68)",relative
+index.html,tablet,834,container section,6,24,949.8,786,1019.7,"Tahoma, Arial, sans-serif",16px,27.2px,48px 0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,tablet,834,grid-3,7,24,1123.4,786,798.2,"Tahoma, Arial, sans-serif",16px,27.2px,0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,tablet,834,card course-card,8,429,1123.4,381,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,tablet,834,course-art,9,454,1148.4,331,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+index.html,tablet,834,badge,10,474,1190.8,76,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+index.html,tablet,834,btn btn-secondary,11,454,1441,331,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,tablet,834,card course-card,12,24,1123.4,381,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,tablet,834,course-art,13,49,1148.4,331,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+index.html,tablet,834,badge,14,69,1190.8,71.7,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+index.html,tablet,834,btn btn-secondary,15,49,1441,331,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,tablet,834,card course-card,16,429,1534.4,381,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,tablet,834,course-art,17,454,1559.4,331,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+index.html,tablet,834,badge,18,474,1601.8,94.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+index.html,tablet,834,btn btn-secondary,19,454,1852.1,331,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,tablet,834,container section,20,24,1969.5,786,501.6,"Tahoma, Arial, sans-serif",16px,27.2px,48px 0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,tablet,834,partners-board,21,24,2143.1,786,280,"Tahoma, Arial, sans-serif",16px,27.2px,24px,24px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,tablet,834,partner ,22,531,2217.1,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,tablet,834,partner ,23,347,2217.1,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,tablet,834,partner ,24,163,2217.1,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,tablet,834,partner ,25,531,2305.1,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,tablet,834,partner ,26,347,2305.1,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,tablet,834,partner partner-special,27,173,2315.1,140,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+index.html,tablet,834,container,28,24,2471.1,786,107.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,tablet,834,btn btn-primary,29,48,2502.8,132.1,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+index.html,tablet,834,site-footer,30,0,2626.9,834,336.8,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+index.html,tablet,834,container,31,24,2666.9,786,200.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+index.html,tablet,834,help-float,32,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+index.html,mobile,390,container header-inner,0,16,0,358,176.3,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,12px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,mobile,390,container section hero,1,16,177.3,358,799.3,"Tahoma, Arial, sans-serif",16px,27.2px,32px 0px,32px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,mobile,390,badge,2,210.5,211.3,163.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,mobile,390,btn btn-primary,3,239.5,444,134.5,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+index.html,mobile,390,btn btn-secondary,4,103.7,444,127.7,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,mobile,390,hero-board,5,16,593.2,358,351.4,"Tahoma, Arial, sans-serif",16px,27.2px,24px,normal,24px,"rgb(255, 255, 255)","rgb(23, 43, 68)",relative
+index.html,mobile,390,container section,6,16,976.6,358,1339.4,"Tahoma, Arial, sans-serif",16px,27.2px,32px 0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,mobile,390,grid-3,7,16,1171.7,358,1112.2,"Tahoma, Arial, sans-serif",16px,27.2px,0px,16px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,mobile,390,card course-card,8,16,1171.7,358,360.1,"Tahoma, Arial, sans-serif",16px,27.2px,20px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,mobile,390,course-art,9,37,1192.7,316,96,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+index.html,mobile,390,badge,10,57,1227.1,76,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+index.html,mobile,390,btn btn-secondary,11,37,1466.4,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,mobile,390,card course-card,12,16,1547.8,358,360.1,"Tahoma, Arial, sans-serif",16px,27.2px,20px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,mobile,390,course-art,13,37,1568.8,316,96,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+index.html,mobile,390,badge,14,57,1603.2,71.7,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+index.html,mobile,390,btn btn-secondary,15,37,1842.5,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,mobile,390,card course-card,16,16,1923.9,358,360.1,"Tahoma, Arial, sans-serif",16px,27.2px,20px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,mobile,390,course-art,17,37,1944.9,316,96,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+index.html,mobile,390,badge,18,57,1979.3,94.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+index.html,mobile,390,btn btn-secondary,19,37,2218.6,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,mobile,390,container section,20,16,2316,358,464,"Tahoma, Arial, sans-serif",16px,27.2px,32px 0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,mobile,390,partners-board,21,16,2467.9,358,280,"Tahoma, Arial, sans-serif",16px,27.2px,16px,12px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+index.html,mobile,390,partner ,22,207,2509.9,108,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,mobile,390,partner ,23,75,2509.9,108,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,mobile,390,partner ,24,207,2585.9,108,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,mobile,390,partner ,25,75,2585.9,108,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,mobile,390,partner ,26,207,2661.9,108,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+index.html,mobile,390,partner partner-special,27,81,2671.9,108,44,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,8px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+index.html,mobile,390,container,28,16,2779.9,358,169.2,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+index.html,mobile,390,btn btn-primary,29,225.9,2880.7,124.1,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+index.html,mobile,390,site-footer,30,0,2981.1,390,620,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+index.html,mobile,390,container,31,16,3021.1,358,484,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+index.html,mobile,390,help-float,32,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+courses.html,desktop,1440,container header-inner,0,160,0,1120,91.5,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,desktop,1440,container page-head,1,160,92.5,1120,198.4,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 32px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,desktop,1440,container,2,160,290.9,1120,1178.1,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,desktop,1440,grid-3,3,160,427.8,1120,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,desktop,1440,card course-card,4,922.7,427.8,357.3,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,course-art,5,947.7,452.8,307.3,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,desktop,1440,badge,6,967.7,495.3,76,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,btn btn-secondary,7,947.7,745.5,307.3,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,card course-card,8,541.3,427.8,357.3,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,course-art,9,566.3,452.8,307.3,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,desktop,1440,badge,10,586.3,495.3,71.7,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,btn btn-secondary,11,566.3,745.5,307.3,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,card course-card,12,160,427.8,357.3,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,course-art,13,185,452.8,307.3,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,desktop,1440,badge,14,205,495.3,94.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,btn btn-secondary,15,185,745.5,307.3,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,grid-3,16,160,926.1,1120,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,desktop,1440,card course-card,17,922.7,926.1,357.3,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,course-art,18,947.7,951.1,307.3,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,desktop,1440,badge,19,967.7,993.5,100.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,btn btn-secondary,20,947.7,1243.8,307.3,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,card course-card,21,541.3,926.1,357.3,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,course-art,22,566.3,951.1,307.3,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,desktop,1440,badge,23,586.3,993.5,99.8,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,btn btn-secondary,24,566.3,1243.8,307.3,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,card course-card,25,160,926.1,357.3,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,course-art,26,185,951.1,307.3,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,desktop,1440,badge,27,205,993.5,88.2,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,btn btn-secondary,28,185,1243.8,307.3,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,desktop,1440,btn btn-primary,29,184,1392.9,136.1,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+courses.html,desktop,1440,site-footer,30,0,1517,1440,336.8,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+courses.html,desktop,1440,container,31,160,1557,1120,200.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+courses.html,desktop,1440,help-float,32,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+courses.html,tablet,834,container header-inner,0,24,0,786,91.5,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,16px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,tablet,834,container page-head,1,24,92.5,786,198.4,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 32px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,tablet,834,container,2,24,290.9,786,2000.3,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,tablet,834,grid-3,3,24,427.8,786,798.2,"Tahoma, Arial, sans-serif",16px,27.2px,0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,tablet,834,card course-card,4,429,427.8,381,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,course-art,5,454,452.8,331,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,tablet,834,badge,6,474,495.3,76,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,tablet,834,btn btn-secondary,7,454,745.5,331,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,card course-card,8,24,427.8,381,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,course-art,9,49,452.8,331,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,tablet,834,badge,10,69,495.3,71.7,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,tablet,834,btn btn-secondary,11,49,745.5,331,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,card course-card,12,429,838.9,381,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,course-art,13,454,863.9,331,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,tablet,834,badge,14,474,906.3,94.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,tablet,834,btn btn-secondary,15,454,1156.6,331,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,grid-3,16,24,1337.2,786,798.2,"Tahoma, Arial, sans-serif",16px,27.2px,0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,tablet,834,card course-card,17,429,1337.2,381,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,course-art,18,454,1362.2,331,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,tablet,834,badge,19,474,1404.6,100.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,tablet,834,btn btn-secondary,20,454,1654.9,331,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,card course-card,21,24,1337.2,381,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,course-art,22,49,1362.2,331,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,tablet,834,badge,23,69,1404.6,99.8,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,tablet,834,btn btn-secondary,24,49,1654.9,331,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,card course-card,25,429,1748.3,381,387.1,"Tahoma, Arial, sans-serif",16px,27.2px,24px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,course-art,26,454,1773.3,331,112,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,tablet,834,badge,27,474,1815.7,88.2,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,tablet,834,btn btn-secondary,28,454,2066,331,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,tablet,834,btn btn-primary,29,48,2215,136.1,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+courses.html,tablet,834,site-footer,30,0,2339.1,834,336.8,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+courses.html,tablet,834,container,31,24,2379.1,786,200.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+courses.html,tablet,834,help-float,32,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+courses.html,mobile,390,container header-inner,0,16,0,358,176.3,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,12px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,mobile,390,container page-head,1,16,177.3,358,192.6,"Tahoma, Arial, sans-serif",16px,27.2px,28px 0px 24px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,mobile,390,container,2,16,369.8,358,2646.6,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,mobile,390,grid-3,3,16,501.2,358,1112.2,"Tahoma, Arial, sans-serif",16px,27.2px,0px,16px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,mobile,390,card course-card,4,16,501.2,358,360.1,"Tahoma, Arial, sans-serif",16px,27.2px,20px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,course-art,5,37,522.2,316,96,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,mobile,390,badge,6,57,556.6,76,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,mobile,390,btn btn-secondary,7,37,795.9,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,card course-card,8,16,877.3,358,360.1,"Tahoma, Arial, sans-serif",16px,27.2px,20px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,course-art,9,37,898.3,316,96,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,mobile,390,badge,10,57,932.7,71.7,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,mobile,390,btn btn-secondary,11,37,1172,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,card course-card,12,16,1253.4,358,360.1,"Tahoma, Arial, sans-serif",16px,27.2px,20px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,course-art,13,37,1274.4,316,96,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,mobile,390,badge,14,57,1308.8,94.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,mobile,390,btn btn-secondary,15,37,1548.1,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,grid-3,16,16,1703,358,1112.2,"Tahoma, Arial, sans-serif",16px,27.2px,0px,16px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+courses.html,mobile,390,card course-card,17,16,1703,358,360.1,"Tahoma, Arial, sans-serif",16px,27.2px,20px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,course-art,18,37,1724,316,96,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,mobile,390,badge,19,57,1758.5,100.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,mobile,390,btn btn-secondary,20,37,1997.7,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,card course-card,21,16,2079.1,358,360.1,"Tahoma, Arial, sans-serif",16px,27.2px,20px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,course-art,22,37,2100.1,316,96,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,mobile,390,badge,23,57,2134.5,99.8,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,mobile,390,btn btn-secondary,24,37,2373.8,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,card course-card,25,16,2455.2,358,360.1,"Tahoma, Arial, sans-serif",16px,27.2px,20px,16px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,course-art,26,37,2476.2,316,96,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,10px,"rgb(23, 43, 68)","rgb(225, 243, 239)",relative
+courses.html,mobile,390,badge,27,57,2510.6,88.2,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(255, 255, 255)",static
+courses.html,mobile,390,btn btn-secondary,28,37,2749.9,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+courses.html,mobile,390,btn btn-primary,29,221.9,2948.1,128.1,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+courses.html,mobile,390,site-footer,30,0,3048.5,390,620,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+courses.html,mobile,390,container,31,16,3088.5,358,484,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+courses.html,mobile,390,help-float,32,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+course.html,desktop,1440,container header-inner,0,160,0,1120,91.5,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+course.html,desktop,1440,container page-head,1,160,92.5,1120,242.5,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 32px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+course.html,desktop,1440,badge,2,1161.5,176.6,118.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+course.html,desktop,1440,container course-layout,3,160,335,1120,1641.1,"Tahoma, Arial, sans-serif",16px,27.2px,0px,32px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+course.html,desktop,1440,card summary,4,160,335,320,481.3,"Tahoma, Arial, sans-serif",16px,27.2px,24px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",sticky
+course.html,desktop,1440,badge badge-amber,5,357.5,362,97.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(128, 80, 0)","rgb(255, 244, 214)",static
+course.html,desktop,1440,btn btn-primary btn-full,6,185,647.3,270,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+course.html,desktop,1440,btn btn-secondary btn-full,7,185,703.7,270,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,desktop,1440,syllabus,8,512,723.3,768,532.6,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,desktop,1440,preview,9,537,1426.1,718,320,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,12px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,desktop,1440,site-footer,10,0,2024.1,1440,336.8,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+course.html,desktop,1440,container,11,160,2064.1,1120,200.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+course.html,desktop,1440,help-float,12,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+course.html,tablet,834,container header-inner,0,24,0,786,91.5,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,16px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+course.html,tablet,834,container page-head,1,24,92.5,786,242.5,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 32px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+course.html,tablet,834,badge,2,691.5,176.6,118.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+course.html,tablet,834,container course-layout,3,24,335,786,2090.1,"Tahoma, Arial, sans-serif",16px,27.2px,0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+course.html,tablet,834,card summary,4,24,335,786,424.9,"Tahoma, Arial, sans-serif",16px,27.2px,24px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,tablet,834,badge badge-amber,5,687.5,362,97.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(128, 80, 0)","rgb(255, 244, 214)",static
+course.html,tablet,834,btn btn-primary btn-full,6,423,647.3,362,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+course.html,tablet,834,btn btn-secondary btn-full,7,49,647.3,362,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,tablet,834,syllabus,8,24,1172.2,786,532.6,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,tablet,834,preview,9,49,1875,736,320,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,12px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,tablet,834,site-footer,10,0,2473,834,336.8,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+course.html,tablet,834,container,11,24,2513,786,200.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+course.html,tablet,834,help-float,12,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+course.html,mobile,390,container header-inner,0,16,0,358,176.3,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,12px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+course.html,mobile,390,container page-head,1,16,177.3,358,236.7,"Tahoma, Arial, sans-serif",16px,27.2px,28px 0px 24px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+course.html,mobile,390,badge,2,255.5,249.4,118.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+course.html,mobile,390,container course-layout,3,16,413.9,358,2109.3,"Tahoma, Arial, sans-serif",16px,27.2px,0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+course.html,mobile,390,card summary,4,16,413.9,358,473.3,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,mobile,390,badge badge-amber,5,255.5,436.9,97.5,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(128, 80, 0)","rgb(255, 244, 214)",static
+course.html,mobile,390,btn btn-primary btn-full,6,37,722.3,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+course.html,mobile,390,btn btn-secondary btn-full,7,37,778.7,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,mobile,390,syllabus,8,16,1291.6,358,508.6,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,mobile,390,preview,9,37,1944.8,316,390,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,12px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+course.html,mobile,390,site-footer,10,0,2555.2,390,620,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+course.html,mobile,390,container,11,16,2595.2,358,484,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+course.html,mobile,390,help-float,12,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+schedule.html,desktop,1440,container header-inner,0,160,0,1120,91.5,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+schedule.html,desktop,1440,container page-head,1,160,92.5,1120,198.4,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 32px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+schedule.html,desktop,1440,container,2,160,290.9,1120,1195.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+schedule.html,desktop,1440,agenda-box anchor,3,512,290.9,768,440,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+schedule.html,desktop,1440,agenda-title,4,513,291.9,766,68,"Tahoma, Arial, sans-serif",16px,27.2px,20px 24px,12px,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",sticky
+schedule.html,desktop,1440,badge,5,537,312.3,66.1,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,desktop,1440,badge,6,1057.8,385.9,89.3,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,desktop,1440,badge,7,1090.6,556.3,56.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,desktop,1440,badge,8,1090.6,726.8,56.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,desktop,1440,badge,9,1094,897.3,53,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,desktop,1440,badge,10,1090.6,1067.7,56.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,desktop,1440,badge,11,1086,1238.2,61,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,desktop,1440,btn btn-primary btn-full,12,185,501.6,270,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+schedule.html,desktop,1440,table-scroll,13,160,877.2,1120,453.7,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+schedule.html,desktop,1440,btn btn-secondary,14,184,1410.6,116.6,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+schedule.html,desktop,1440,site-footer,15,0,1534.7,1440,336.8,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+schedule.html,desktop,1440,container,16,160,1574.7,1120,200.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+schedule.html,desktop,1440,help-float,17,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+schedule.html,tablet,834,container header-inner,0,24,0,786,91.5,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,16px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+schedule.html,tablet,834,container page-head,1,24,92.5,786,198.4,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 32px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+schedule.html,tablet,834,container,2,24,290.9,786,1510.9,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+schedule.html,tablet,834,agenda-box anchor,3,24,290.9,786,440,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+schedule.html,tablet,834,agenda-title,4,25,291.9,784,68,"Tahoma, Arial, sans-serif",16px,27.2px,20px 24px,12px,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",sticky
+schedule.html,tablet,834,badge,5,49,312.3,66.1,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,tablet,834,badge,6,587.8,385.9,89.3,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,tablet,834,badge,7,620.6,556.3,56.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,tablet,834,badge,8,620.6,726.8,56.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,tablet,834,badge,9,624,897.3,53,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,tablet,834,badge,10,620.6,1067.7,56.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,tablet,834,badge,11,616,1238.2,61,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,tablet,834,btn btn-primary btn-full,12,49,938.4,736,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+schedule.html,tablet,834,table-scroll,13,24,1192.3,786,453.7,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+schedule.html,tablet,834,btn btn-secondary,14,48,1725.7,116.6,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+schedule.html,tablet,834,site-footer,15,0,1849.8,834,336.8,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+schedule.html,tablet,834,container,16,24,1889.8,786,200.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+schedule.html,tablet,834,help-float,17,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+schedule.html,mobile,390,container header-inner,0,16,0,358,176.3,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,12px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+schedule.html,mobile,390,container page-head,1,16,177.3,358,192.6,"Tahoma, Arial, sans-serif",16px,27.2px,28px 0px 24px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+schedule.html,mobile,390,container,2,16,369.8,358,1508.3,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+schedule.html,mobile,390,agenda-box anchor,3,16,369.8,358,400,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+schedule.html,mobile,390,agenda-title,4,17,370.8,356,59.2,"Tahoma, Arial, sans-serif",16px,27.2px,16px,12px,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",sticky
+schedule.html,mobile,390,badge,5,33,386.8,66.1,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,mobile,390,badge,6,183.8,452,89.3,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,mobile,390,badge,7,216.6,611.5,56.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,mobile,390,badge,8,216.6,771,56.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,mobile,390,badge,9,220,930.4,53,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,mobile,390,badge,10,216.6,1089.9,56.4,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,mobile,390,badge,11,212,1249.4,61,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+schedule.html,mobile,390,btn btn-primary btn-full,12,37,995,316,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+schedule.html,mobile,390,table-scroll,13,16,1223.3,358,453.7,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+schedule.html,mobile,390,btn btn-secondary,14,241.4,1809.7,108.6,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+schedule.html,mobile,390,site-footer,15,0,1910.1,390,620,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+schedule.html,mobile,390,container,16,16,1950.1,358,484,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+schedule.html,mobile,390,help-float,17,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+contact.html,desktop,1440,container header-inner,0,160,0,1120,91.5,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,24px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+contact.html,desktop,1440,container page-head,1,160,92.5,1120,198.4,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 32px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+contact.html,desktop,1440,container,2,160,290.9,1120,1021.1,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+contact.html,desktop,1440,card contact-card,3,732,290.9,548,225.4,"Tahoma, Arial, sans-serif",16px,27.2px,24px,12px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+contact.html,desktop,1440,card contact-card,4,160,290.9,548,225.4,"Tahoma, Arial, sans-serif",16px,27.2px,24px,12px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+contact.html,desktop,1440,notice-area,5,160,952.2,1120,220,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",relative
+contact.html,desktop,1440,notice notice-back,6,816,976.2,440,190,"Tahoma, Arial, sans-serif",12px,20.4px,132px 24px 24px,normal,16px,"rgb(23, 43, 68)","rgb(225, 243, 239)",absolute
+contact.html,desktop,1440,notice notice-front,7,840,952.2,440,150,"Tahoma, Arial, sans-serif",16px,27.2px,24px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",absolute
+contact.html,desktop,1440,badge badge-amber,8,1160.7,979.2,94.3,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(128, 80, 0)","rgb(255, 244, 214)",static
+contact.html,desktop,1440,btn btn-primary,9,184,1235.9,142.5,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+contact.html,desktop,1440,site-footer,10,0,1360,1440,336.8,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+contact.html,desktop,1440,container,11,160,1400,1120,200.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+contact.html,desktop,1440,help-float,12,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+contact.html,tablet,834,container header-inner,0,24,0,786,91.5,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,16px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+contact.html,tablet,834,container page-head,1,24,92.5,786,198.4,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 32px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+contact.html,tablet,834,container,2,24,290.9,786,1068.7,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+contact.html,tablet,834,card contact-card,3,429,290.9,381,225.4,"Tahoma, Arial, sans-serif",16px,27.2px,24px,12px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+contact.html,tablet,834,card contact-card,4,24,290.9,381,225.4,"Tahoma, Arial, sans-serif",16px,27.2px,24px,12px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+contact.html,tablet,834,notice-area,5,24,999.8,786,220,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",relative
+contact.html,tablet,834,notice notice-back,6,346,1023.8,440,190,"Tahoma, Arial, sans-serif",12px,20.4px,132px 24px 24px,normal,16px,"rgb(23, 43, 68)","rgb(225, 243, 239)",absolute
+contact.html,tablet,834,notice notice-front,7,370,999.8,440,150,"Tahoma, Arial, sans-serif",16px,27.2px,24px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",absolute
+contact.html,tablet,834,badge badge-amber,8,690.7,1026.8,94.3,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(128, 80, 0)","rgb(255, 244, 214)",static
+contact.html,tablet,834,btn btn-primary,9,48,1283.5,142.5,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 20px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+contact.html,tablet,834,site-footer,10,0,1407.6,834,336.8,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+contact.html,tablet,834,container,11,24,1447.6,786,200.8,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+contact.html,tablet,834,help-float,12,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+contact.html,mobile,390,container header-inner,0,16,0,358,176.3,"Tahoma, Arial, sans-serif",16px,27.2px,16px 0px,12px,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+contact.html,mobile,390,container page-head,1,16,177.3,358,192.6,"Tahoma, Arial, sans-serif",16px,27.2px,28px 0px 24px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+contact.html,mobile,390,container,2,16,369.8,358,1606.3,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",static
+contact.html,mobile,390,card contact-card,3,16,369.8,358,214,"Tahoma, Arial, sans-serif",16px,27.2px,20px,12px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+contact.html,mobile,390,card contact-card,4,16,599.8,358,214,"Tahoma, Arial, sans-serif",16px,27.2px,20px,12px,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+contact.html,mobile,390,notice-area,5,16,1524.9,358,250,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(23, 43, 68)","rgba(0, 0, 0, 0)",relative
+contact.html,mobile,390,notice notice-back,6,16,1548.9,334,218,"Tahoma, Arial, sans-serif",12px,20.4px,150px 20px 20px,normal,16px,"rgb(23, 43, 68)","rgb(225, 243, 239)",absolute
+contact.html,mobile,390,notice notice-front,7,40,1524.9,334,175,"Tahoma, Arial, sans-serif",16px,27.2px,20px,normal,16px,"rgb(23, 43, 68)","rgb(255, 255, 255)",absolute
+contact.html,mobile,390,badge badge-amber,8,258.7,1547.9,94.3,27.2,"Tahoma, Arial, sans-serif",12px,19.2px,4px 10px,normal,999px,"rgb(128, 80, 0)","rgb(255, 244, 214)",static
+contact.html,mobile,390,btn btn-primary,9,215.5,1907.7,134.5,44.4,"Tahoma, Arial, sans-serif",14px,22.4px,10px 16px,normal,10px,"rgb(255, 255, 255)","rgb(15, 118, 110)",static
+contact.html,mobile,390,site-footer,10,0,2008.1,390,620,"Tahoma, Arial, sans-serif",16px,27.2px,40px 0px 96px,normal,0px,"rgb(255, 255, 255)","rgb(23, 43, 68)",static
+contact.html,mobile,390,container,11,16,2048.1,358,484,"Tahoma, Arial, sans-serif",16px,27.2px,0px,normal,0px,"rgb(255, 255, 255)","rgba(0, 0, 0, 0)",static
+contact.html,mobile,390,help-float,12,20,932,48,48,"Tahoma, Arial, sans-serif",22px,37.4px,0px,normal,50%,"rgb(255, 255, 255)","rgb(15, 118, 110)",fixed
+widgets/preview.html,desktop,716,badge,0,610.2,16,89.8,23.6,"Tahoma, Arial, sans-serif",11px,17.6px,3px 8px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+widgets/preview.html,desktop,716,IFRAME,1,16,113.1,684,190,"Tahoma, Arial, sans-serif",13px,22.1px,0px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+widgets/preview.html,tablet,734,badge,0,628.2,16,89.8,23.6,"Tahoma, Arial, sans-serif",11px,17.6px,3px 8px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+widgets/preview.html,tablet,734,IFRAME,1,16,113.1,702,190,"Tahoma, Arial, sans-serif",13px,22.1px,0px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+widgets/preview.html,mobile,314,badge,0,212.2,12,89.8,23.6,"Tahoma, Arial, sans-serif",11px,17.6px,3px 8px,normal,999px,"rgb(15, 118, 110)","rgb(225, 243, 239)",static
+widgets/preview.html,mobile,314,IFRAME,1,12,106.5,290,240,"Tahoma, Arial, sans-serif",13px,22.1px,0px,normal,10px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+widgets/session-card.html,desktop,682,lesson-card,0,16,16,650,135.9,"Tahoma, Arial, sans-serif",13px,22.1px,16px,normal,12px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+widgets/session-card.html,tablet,700,lesson-card,0,16,16,668,135.9,"Tahoma, Arial, sans-serif",13px,22.1px,16px,normal,12px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
+widgets/session-card.html,mobile,288,lesson-card,0,12,12,264,160.3,"Tahoma, Arial, sans-serif",13px,22.1px,12px,normal,12px,"rgb(23, 43, 68)","rgb(255, 255, 255)",static
